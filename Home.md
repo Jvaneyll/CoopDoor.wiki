@@ -8,4 +8,4 @@ There came the motivation : why not to make a simple and cheap (at least cheaper
 ### Mobile parts
 To keep it simple, I wanted to have a simple DC motor to open and close a horizontally sliding door as there was not enough space to make vertical move on our coop. I quickly opted for a direct rack and pinion transmission on the superior edge of the door.
 ### Controller systems
-Again, opting for simplicity, 
+Again, opting for simplicity but reliability, I thought using an a small as possible controller to drive an H-bridge
