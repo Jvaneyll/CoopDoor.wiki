@@ -8,4 +8,6 @@ There came the motivation : why not to make a simple and cheap (at least cheaper
 ### Mobile parts
 To keep it simple, I wanted to have a simple DC motor to open and close a horizontally sliding door as there was not enough space to make vertical move on our coop. I quickly opted for a direct rack and pinion transmission on the superior edge of the door.
 ### Controller systems
-Again, opting for simplicity but reliability, I thought using an a small as possible controller to drive an H-bridge
+Again, opting for simplicity but reliability, I thought using an a small as possible controller to drive an H-bridge controlling the motor in both direction. In order to decide the times for opening/closing the door, I decided to opt on a Real Time Controller (RTC) and calculate the sunrise and sunset based on the current date/time of the year/day.
+### Power supply
+To be independent 
