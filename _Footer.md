@@ -1,1 +1,1 @@
-[Homepage](https://github.com/Jvaneyll/CoopDoor/wiki)
+[Back to Homepage](https://github.com/Jvaneyll/CoopDoor/wiki)
