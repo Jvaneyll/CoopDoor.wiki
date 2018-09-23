@@ -9,6 +9,6 @@ I try to describe as best as possible the entire project hereunder. If you feel 
 ## Table of content
 1. [Technical choices & hardware list](https://github.com/Jvaneyll/CoopDoor/wiki/Technical-choices-and-list-of-hardware)
 2. [Mechanical parts installation](https://github.com/Jvaneyll/CoopDoor/wiki/Mechanical-parts-installation)
-3. [Power supply installation]()
+3. [Power supply installation](https://github.com/Jvaneyll/CoopDoor/wiki/Power-supply-installation)
 3. [Electronic connections and schema](https://github.com/Jvaneyll/CoopDoor/wiki/Electronic-connections-and-schema)
 4. [Code logic and description](https://github.com/Jvaneyll/CoopDoor/wiki/Code-logic-and-description)
