@@ -7,7 +7,7 @@ There came the motivation : why not to make a simple and cheap (at least cheaper
 I try to describe as best as possible the entire project hereunder. If you feel something is missing/inprecise, please let me know.
 
 ## Table of content
-### [Technical choices & hardware list](https://github.com/Jvaneyll/CoopDoor/wiki/Technical-choices-and-list-of-hardware)
-### Mechanical parts installation
-### [Electronic connections and schema](https://github.com/Jvaneyll/CoopDoor/wiki/Electronic-connections-and-schema)
-### [Code logic and description](https://github.com/Jvaneyll/CoopDoor/wiki/Code-logic-and-description)
+1. [Technical choices & hardware list](https://github.com/Jvaneyll/CoopDoor/wiki/Technical-choices-and-list-of-hardware)
+2. [Mechanical parts installation](https://github.com/Jvaneyll/CoopDoor/wiki/Mechanical-parts-installation)
+3. [Electronic connections and schema](https://github.com/Jvaneyll/CoopDoor/wiki/Electronic-connections-and-schema)
+4. [Code logic and description](https://github.com/Jvaneyll/CoopDoor/wiki/Code-logic-and-description)
