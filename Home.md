@@ -10,4 +10,4 @@ I try to describe as best as possible the entire project hereunder. If you feel 
 ### [Technical choices & hardware list](https://github.com/Jvaneyll/CoopDoor/wiki/Technical-choices-and-list-of-hardware)
 ### Mechanical parts installation
 ### Electronic connections and schema
-### Code logic and description
+### [Code logic and description](https://github.com/Jvaneyll/CoopDoor/wiki/Code-logic-and-description)
